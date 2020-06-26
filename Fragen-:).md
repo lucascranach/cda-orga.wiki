@@ -3,6 +3,12 @@
 ### Thesaurus
 Bei den neueren Daten/ Exporten scheint es keine Verknüpfung mehr zu den Gemälden zu geben.
 
+### Bildwildwuchs
+- 11_RKD
+- /US_WMAB_NONE-001_FR049C/12_KOE/
+- /US_NMA_57-22_FR075/01_Overall/
+- /pyramid
+
 ## Fehlende Bilder
 - Missing remote images for ‘BE_MRBAB_405_FR-none’
 - Missing remote images for ‘CH_KMB_180_FR-none’
