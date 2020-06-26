@@ -193,6 +193,17 @@ Für den Pfad-Parameter `:id`, wird auf die Inventarnummer eines Archivals zurü
 | /publications/:id            | Daten zu einer Publikation                                   | -/-  | -/-   |
 | /publications/:id/references | Liste von Referenzen zu Gemälde-, Grafik- und Archival-Ressourcen | -/-  | -/-   |
 
+### Paginierung
+Eine Paginierung der zurückgegeben Daten ist über die Angabe von Query Parametern möglich. Diese können an die URLs der Listenressourcen gehangen werden.
+
+Mögliche Query Parameter, beispielhaft für die Ressource „publications”:
+
+| Ressource                    | GET                                                          | PUT  | PATCH |
+| ---------------------------- | ------------------------------------------------------------ | ---- | ----- |
+| /publications/?from          | Offset, ausgehend vom ersten Datensatz                       | -/-  | -/-   |
+| /publications/?size          | Anzahl der Datensätze, die zurückgegeben werden sollen       | -/-  | -/-   |
+
+
 **Anmerkungen**
 
 Die Begriffe "Publikation" und "Literatur" werden synonym verwendet.
@@ -206,3 +217,4 @@ Eine Referenz stellt hier einen Datensatz dar, aus dem folgende Informationen he
   * Katalognummer
   * Abbildung / Tafel
   * evtl. weitere Informationen
+
