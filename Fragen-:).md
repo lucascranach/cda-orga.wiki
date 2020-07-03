@@ -54,4 +54,6 @@
 - Missing remote images for ‘PRIVATE_NONE-308A_FR-none’ (bearbeitet) 
 
 ### Texte
-Titel // Datierung
+Titel // Datierung<br>
+Medium<br>
+Autor
