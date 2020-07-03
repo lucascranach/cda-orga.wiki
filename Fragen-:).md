@@ -54,6 +54,12 @@
 - Missing remote images for ‘PRIVATE_NONE-308A_FR-none’ (bearbeitet) 
 
 ### Texte
+
+#### Werknormdatenübersicht
 Titel // Datierung<br>
 Medium<br>
 Autor
+
+#### Abzug
+Datierung<br>
+Ort/ Besitzer
