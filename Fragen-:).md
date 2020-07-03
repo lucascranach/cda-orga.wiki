@@ -52,3 +52,6 @@
 - Missing remote images for ‘US_AAMP_1961-005-000_FR413A’
 - Missing remote images for ‘PL_MN_MNa-SA101_FR-none’
 - Missing remote images for ‘PRIVATE_NONE-308A_FR-none’ (bearbeitet) 
+
+### Texte
+Titel // Datierung
