@@ -1,3 +1,9 @@
+## Für das Meeting am 24.08.
+
+- Nulltreffersuchen
+- Probleme beim Import
+- 
+
 ## Für das Meeting am 03.07
 
 ### Thesaurus
