@@ -2,7 +2,7 @@
 
 - Nulltreffersuchen
 - Probleme beim Import
-- 
+- Mehrfachtreffer: Luther & Leipzig
 
 ## Für das Meeting am 03.07
 
