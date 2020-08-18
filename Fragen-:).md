@@ -3,6 +3,7 @@
 - Nulltreffersuchen
 - Probleme beim Import
 - Mehrfachtreffer: Luther & Leipzig
+- Abschlussarbeiten: VR & Interaktion mit Artefakten
 
 ## Für das Meeting am 03.07
 
