@@ -4,6 +4,9 @@
 - Probleme beim Import
 - Mehrfachtreffer: Luther & Leipzig
 - Abschlussarbeiten: VR & Interaktion mit Artefakten, Kategorisierung
+- Bildersetzungen (Numbers Liste)
+- Texte mit Steuerzeichen
+- https/ Providerwechsel
 
 ## Für das Meeting am 03.07
 
