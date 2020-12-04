@@ -9,6 +9,7 @@ Version: 0.1
 - Wie sind Archivalien, Literatur und Gemälde/ Grafiken verknüpft?
 
 ***
+
 ## Struktur des CDA
 
 Die über das CDA zugänglich gemachten Werke und Daten lassen sich wie folgt kategorisieren:
