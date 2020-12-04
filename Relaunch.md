@@ -6,28 +6,27 @@ Version: 0.1
 ***
 
 ## Fragen
-
-### Wie sind Archivalien, Literatur und Gemälde/ Grafiken verknüpft?
+- Wie sind Archivalien, Literatur und Gemälde/ Grafiken verknüpft?
 
 ## Struktur des CDA
 
 Die über das CDA zugänglich gemachten Werke und Daten lassen sich wie folgt kategorisieren:
 
 ### Gemälde
-Zu jedem Gemälde, identifizierbar über eine eindeutige ObjectId, liegen ein bis n [Abbildungen](#abbildungen) sowie struktuierte textuelle Informationen vor. Gemälde können untereinander verknüft sein, z.B. wenn es sich um eine Serie oder ein mehrteiliges Werk (z.B. Triptychon) handelt. Gemälde sind darüber hinaus mit [Archivalien](#archivalien) und [Literatur](#literatur) innerhalb des CDA verknüpft.
+Zu jedem Gemälde, identifizierbar über eine eindeutige ObjectId, liegen ein bis n [Abbildungen](#abbildungen) sowie struktuierte textuelle Informationen vor. Gemälde können untereinander verknüpft sein, z.B. wenn es sich um eine Serie oder ein mehrteiliges Werk (z.B. Triptychon) handelt. Gemälde sind darüber hinaus mit [Archivalien](#archivalien) und [Literatur](#literatur) innerhalb des CDA verknüpft.
 
 ### Grafiken (beta)
-Grafiken sind deutlich komplexer in der Struktur als die Gemälde. Sie sind in ihrer Struktur hierarchisch aufgebaut. Die inhaltliche Klammer bildet der Werknormdatensatz. Dieser repräsentiert die Satzvorlage oder Motiv und umfasst verschiedene Metadaten dieses Motivs. Zu den Werknormdaten gehört jedoch kein konkretes Abbild. 
+Grafiken sind deutlich komplexer in der Struktur als Gemälde. Sie sind in ihrer Struktur hierarchisch aufgebaut. Die inhaltliche Klammer bildet der Werknormdatensatz. Dieser repräsentiert die Satzvorlage oder das Motiv und umfasst verschiedene Metadaten der Satzvorlage. Zu den Werknormdaten gehört jedoch kein konkretes Abbild. 
 
-Einem Werknormdatensatz sind verschiedene Abzüge zugeordnet. Ein Abzug ist ein konkreter Druck und somit sind diesem auch ein bis n [Abbildungen](#abbildungen) zugeordnet. Die Abzüge sind nach Zuständen und Auflagen strukturiert. Ein **Zustand** bezieht sich auf den Zustand der Satzvorlage, z.B. des Holzschnitts. Die **Auflage** bezeichnet die Gesamtzahl der nach einer unveränderten Satzvorlage gedruckten Expemplare.
+Einem Werknormdatensatz sind verschiedene Abzüge zugeordnet. Ein Abzug ist ein konkreter Druck und somit sind diesem auch ein bis n [Abbildungen](#abbildungen) zugeordnet. Die Abzüge sind nach Zuständen und Auflagen strukturiert. Ein **Zustand** bezieht sich auf den Zustand der Satzvorlage, z.B. des Holzschnitts. Die **Auflage** bezeichnet die Gesamtzahl der nach einer unveränderten Satzvorlage gedruckten Exemplare.
 
 Die Satzvorlage wurde über die Zeit teils verändert, so dass sich verschiedene Zustände ergeben, innerhalb derer ein bis n Auflagen gedruckt wurden. Die Zuordnung zu einer bestimmten Auflage lässt sich jedoch nicht immer bestimmen.
 
-### Archivalen
-Hier handelt es sich im Archivdokumente zu denen es textuelle Informationen und ein bis n [Abbildungen](#abbildungen) gibt. Archivalen sind mit [Gemälden](#gemaelden), [Grafiken](#grafiken) und [Literatur](#literatur) innerhalb des CDA verknüpft.
+### Archivalien
+Hier handelt es sich im Archivdokumente zu denen es textuelle Informationen und ein bis n [Abbildungen](#abbildungen) gibt. Archivalien sind mit [Gemälden](#gemaelden), [Grafiken](#grafiken) und [Literatur](#literatur) innerhalb des CDA verknüpft.
 
 ### Literatur
-Im Bereich Literatur werden Veröffentlichungen zu Werken oder Archivalien zugänglich gemacht. Hierzu gibt es ausschließlich textuelle Informationen und Verknüfungen zu den jeweiligen [Gemälden](#gemaelden), [Grafiken](#grafiken) oder [Archivalien](#archivalien).
+Im Bereich Literatur werden Veröffentlichungen zu Werken oder Archivalien zugänglich gemacht. Hierzu gibt es ausschließlich textuelle Informationen und Verknüpfungen zu den jeweiligen [Gemälden](#gemaelden), [Grafiken](#grafiken) oder [Archivalien](#archivalien).
 
 ### Abbildungen
 Die Abbildungen liegen im Dateisystem und werden ausschließlich über eine definierte Ordnerstruktur und [Nomenklatur](https://th-koeln.sciebo.de/s/TYnRJ1oxYI1v2ud) mit den textuellen Inhalten verknüpft.
@@ -35,9 +34,9 @@ Die Abbildungen liegen im Dateisystem und werden ausschließlich über eine defi
 ### Datenstrukturen & -ablage
 tbd.
 
-## Refacoring 2021
+## Refactoring 2021
 
-Mit der Entwicklung der ersten Version sind einige Defizite explizit geworden.
+Mit der Entwicklung der ersten Version sind einige Defizite explizit geworden:
 
 - komplexer Code & viele Abhängigkeiten aufgrund von Gatsby
 - stark segmentierter Code und komplexe Abhängigkeitsketten aufgrund von Atomic Design
@@ -70,11 +69,18 @@ image-data-1.0.json
 artefakt-information-v1.0.json
 ```
 
-Derzeit werden auch noch Bildunterschriften zu den Abbildungen gepflegt. Diese werden jedoch nicht in der zentralen Datenbank (TMS) abgelegt, sondern aus organisatorischen Gründen in einer MySQL Datenbank.
+Derzeit werden auch noch Bildunterschriften zu den Abbildungen gepflegt. Diese werden jedoch nicht in der zentralen Datenbank (TMS) abgelegt, sondern aus organisatorischen Gründen in einer MySQL Datenbank. Hier wäre der Vorschlag diese zukünftig in den EXIF Daten der jeweiligen Abbildung zu speichern. 
 
-Hier wäre der Vorschlag diese zukünftig in den EXIF Daten der jeweiligen Abbildung zu speichern. 
+Damit wäre ein Datensatz immer in sich geschlossen und autak. Einzelne Werke könnten mitsamt allen Daten nachhaltig genutzt und/ oder zur Nutzung bereit gestellt werden. 
 
-Damit wäre ein Datensatz immer in sich geschlossen und autak. Einzelne Werke könnten mitsamt alle Daten nachhaltig genutzt und/ oder zur Nutzung bereit gestellt werden. 
+#### Detailseiten
+generiert via SPG
+
+#### Übersichtsseite
+statischer Rahmen, Daten on Demand aus Elastic Search akquiriert, ggf. Top 100 statisch vorgeneriert
+
+#### Filter
+Keine Ahnung :)
 
 
 ### Bereiche des CDA
