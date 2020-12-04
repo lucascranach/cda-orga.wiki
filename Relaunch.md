@@ -34,6 +34,10 @@ Die Abbildungen liegen im Dateisystem und werden ausschließlich über eine defi
 ### Datenstrukturen & -ablage
 tbd.
 
+
+***
+
+
 ## Refactoring 2021
 
 Mit der Entwicklung der ersten Version sind einige Defizite explizit geworden:
