@@ -29,12 +29,11 @@ Hier handelt es sich im Archivdokumente zu denen es textuelle Informationen und 
 ### Literatur
 Im Bereich Literatur werden Veröffentlichungen zu Werken oder Archivalien zugänglich gemacht. Hierzu gibt es ausschließlich textuelle Informationen und Verknüfungen zu den jeweiligen [Gemälden](#gemaelden), [Grafiken](#grafiken) oder [Archivalien](#archivalien).
 
-
 ### Abbildungen
 Die Abbildungen liegen im Dateisystem und werden ausschließlich über eine definierte Ordnerstruktur und [Nomenklatur](https://th-koeln.sciebo.de/s/TYnRJ1oxYI1v2ud) mit den textuellen Inhalten verknüpft.
 
 ### Datenstrukturen & -ablage
-
+tbd.
 
 ## Refacoring 2021
 
@@ -54,6 +53,30 @@ Mit der Entwicklung der ersten Version sind einige Defizite explizit geworden.
 - möglichst wenige Abhängigkeiten
 - möglichst einfache Integration von (studentischen) Teilprojekten
 
+### Realisierungsvorschlag
+
+#### Daten
+
+Die Daten sollten zukünftig möglichst inhaltlich gekapselt, zugänglich und lesbar abgelegt werden. Die Idee wäre hier, die strukturierten textuellen Informationen möglichst nah an die Bilddaten zu legen, statt sie entkoppelt in einem anderen System oder an einem anderen Ort zu halten. Der Gedanke wäre die textuellen Informationen mit ins jeweilige Bildverzeichnis zu legen, sei es als JSON oder XML oder beides. Bei den Bilddaten wird dies ja bereits gemacht:
+
+```
+01_Overall
+02_Reverse
+03_IRR
+04_X-radiograph
+06_Detail
+07_Photomicrograph
+image-data-1.0.json
+artefakt-information-v1.0.json
+```
+
+Derzeit werden auch noch Bildunterschriften zu den Abbildungen gepflegt. Diese werden jedoch nicht in der zentralen Datenbank (TMS) abgelegt, sondern aus organisatorischen Gründen in einer MySQL Datenbank.
+
+Hier wäre der Vorschlag diese zukünftig in den EXIF Daten der jeweiligen Abbildung zu speichern. 
+
+Damit wäre ein Datensatz immer in sich geschlossen und autak. Einzelne Werke könnten mitsamt alle Daten nachhaltig genutzt und/ oder zur Nutzung bereit gestellt werden. 
+
+
 ### Bereiche des CDA
 
 #### Übersichtsseite
@@ -70,6 +93,11 @@ Zukünftig werden ggf. folgende Funktionen bereit gestellt:
 - Sammeln von Artefakten in einer Art Sammelkorb
 - Speichern von Filter- und Sortiereinstellungen
 
+##### Vorschlag für die Realisierung
+
+#### Detailseite
+tbd.
+
 
 ## Version 1: Gatsby
 
@@ -85,13 +113,19 @@ Die Datenbasis ändert sich ca. vier mal im Jahr. Daher wurde für Version 1 der
 Für die erste Version wurden die XML Daten mit Hilfe des neu entwickelten Importers strukturiert, aggregiert und angereichert.
 
 ### Atomic Design
+tbd.
 
 ### Gatsby
+tbd.
 
 ### Image Viewer
+tbd.
 
 ### Watermarks
+tbd.
 
 ### Daten zu Abbildungen
+tbd.
 
 ### Elastic Search
+tbd.
