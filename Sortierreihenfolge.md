@@ -49,4 +49,16 @@ Grafiken
 1506-0002           = 4 + 2*10000                    = 1506-20004 // Werknormdatensatz Stag Hunt
 ```
 
-Das wäre mein Vorschlag. 
+## Anpassung Daniel Görres 04.2021
+```
+1506-0010 = Werknormdatensatz Christophorus
+1506-0010-01-001 1. Zustand 1. Abzug Christophorus
+1506-0010-01-002 1.Zustand 2. Abzug
+1506-0010-02-001 2. Zustand 1.Abzug
+1506-0010-02-001-01 2.Zustand 2. Abzug - der uns erst nachträglich begegnet
+1506-0010-02-002 2. Zustand 3.Abzug...
+1506-0011 = Werknormdatensatz Adliges Paar zu Pferde, der nachträglich auftauchte
+1506-0020 = Werknormdatensatz Stag Hunt
+```
+
+Die Ziffer, die den jeweiligen Werknormdatensatz pro Jahr bezeichnet ist also einfach eine Stelle innerhalb des Vierblocks nach vorne gerückt, von 0001 zu 0010, die letzte Ziffer im Vierblock ist somit den Einschüben vorbehalten. Es stellt sich an manchen Stellen als sinnvoll heraus, gewisse Sprünge in der Reihenfolge zu machen, etwa von 1506-0010-01 zur folgenden Nummer 1506-0010-15. An diesen Stellen ist zu erwarten, dass sich später noch hinzukommende Blätter dazwischenschieben werden. 
