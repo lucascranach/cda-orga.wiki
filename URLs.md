@@ -7,4 +7,4 @@
 - [TheRembrandtDatabase](http://rembrandtdatabase.org/)
 
 ## Admintools
-- [Image Browser](https://lucascranach.org/admin/browser/index.html)
+- [Image Browser](https://lucascranach.org/admin/image-browser/index.html)
