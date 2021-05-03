@@ -1,0 +1,5 @@
+Dateiart / Beschreibung: z. B. „Digitale Aufnahme #Digitale Image“ = Überschrift (max. 256)
+Abbildung Beschreibung: z. B. „Gesamtaufnahme #Overall“ = Beschreibung (max. 2000, hier haben wir ja in wenigen Fällen, wie bei Abb. aus KHM Wien, sehr lange Erklärungen drin)
+Abbildung Datum: z. B. „2019“ = Spezielle Anweisungen (max. 256) (die klassischen IPTC-Datumsfelder können hier nicht genutzt werden, da diese nur den Eintrag eines spezifischen Tages erlauben)
+Abbildung Autor / Rechte: z. B. „Luigi Antonelli, Museo Poldi Pezzoli, Milano“ = Urheberrechtsvermerk (max. 128)
+Abbildung Quelle: z. B. „Museo Poldi Pezzoli, Milano“ = Kontakt (max. 128)
