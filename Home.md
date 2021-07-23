@@ -1,0 +1,1 @@
+https://github.com/lucascranach/cda-orga/blob/master/notizen-2021-07-19
