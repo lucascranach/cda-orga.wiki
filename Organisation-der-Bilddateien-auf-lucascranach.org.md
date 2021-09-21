@@ -1,7 +1,14 @@
 Für alle Artefakte liegen verschiedene Bildgrößen bereit. Die Größen **xsmall**, **small** und **medium** liegen als JPG komprimierte Dateien vor und enthalten kein Wasserzeichen. Die Größe **origin** liegt ebenfalls als JPG komprimierte Datei vor und enthält ein Wasserzeichen. Sie ist in der Originalgröße der ursprünglichen TIF Datei abgelegt. Darüber hinaus liegt jeweils noch ein Version im [Deep Zoomable Image Format](https://en.wikipedia.org/wiki/Deep_Zoom) vor. 
 
-Die einzelnen Ressourcen und weitere Metadaten zu den Artefakten werden in einer **JSON Datei** pro Artefakt bereit gestellt. Diese Datei ist zusammen mit den Bilddateien im Dateisystem organisiert. Die Verzeichnisstruktur wird weiter unten erläutert.
+Die einzelnen Ressourcen und weitere **Metadaten** zu den Artefakten werden in einer **JSON Datei** pro Artefakt bereit gestellt. Diese Datei ist zusammen mit den Bilddateien im Dateisystem organisiert. Die Verzeichnisstruktur wird weiter unten erläutert.
 
 ## Gemälde
+Die Bilddateien und die Metadaten zu einem Gemälde sind in einem Verzeichnis zusammengefasst. Der Verzeichnisname setzt sich aus der *Inventarnummer* und dem *Objektnamen* zusammen:
+
+```
+"objectName": "FR006",
+"inventoryNumber": "CH_SORW_1925-1b",
+
+```
 
 
