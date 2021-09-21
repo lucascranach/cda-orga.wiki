@@ -3,4 +3,4 @@
 - [Guidelines images and pdf documents](Guidelines-images-and-pdf-documents)
 
 ## Import
-- [Crystal Report aus TMS](XMLDOCS:-Doku-des-Crystal-Reports-aus-dem-TMS)
+- [Crystal Report aus TMS](https://github.com/lucascranach/cda-orga/wiki/XMLDOCS:-Doku-des-Crystal-Reports-aus-dem-TMS)
