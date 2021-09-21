@@ -2,7 +2,7 @@ Für alle Artefakte liegen verschiedene Bildgrößen bereit. Die Größen **xsma
 
 Die einzelnen Ressourcen und weitere **Metadaten** zu den Artefakten werden in einer **JSON Datei** pro Artefakt bereit gestellt. Diese Datei ist zusammen mit den Bilddateien im Dateisystem organisiert. Die Verzeichnisstruktur wird weiter unten erläutert.
 
-Für das jeweilige Artefakt liegen teils unterschiedliche Abbildungsarten, wie Detail- oder Infrarotaufnahmen vor. Weitere Informationen hierzu finden sich unter [Verschiedene Abbildungsarten und deren Organisation](Verschiedene-Abbildungsarten-und-deren-Organisation).
+Für das jeweilige Artefakt liegen teils unterschiedliche Abbildungsarten, wie Detail- oder Infrarotaufnahmen vor. Weitere Informationen hierzu finden sich unter [Guidelines images and pdf documents](Guidelines-images-and-pdf-documents).
 
 ## Gemälde
 Die Bilddateien und die Metadaten zu einem Gemälde sind in einem Verzeichnis zusammengefasst. Der Verzeichnisname setzt sich aus der *Inventarnummer* und dem *Objektnamen* zusammen:
