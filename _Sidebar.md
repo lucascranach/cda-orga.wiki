@@ -12,3 +12,6 @@
 - [Sortierreihenfolge der Graphiken](Sortierreihenfolge)
 - [RESTful-API](RESTful-API)
 - [Relaunch](Relaunch)
+
+## Misc
+- [Mengengerüst 2025](Mengengerüst-2025)
