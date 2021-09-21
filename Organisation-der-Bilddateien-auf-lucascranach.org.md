@@ -8,7 +8,7 @@ Die Bilddateien und die Metadaten zu einem Gemälde sind in einem Verzeichnis zu
 ```
 "objectName": "FR006",
 "inventoryNumber": "CH_SORW_1925-1b",
-
 ```
 
+Hieraus würde sich folgender Verzeichnisname ergeben: [CH_SORW_1925-1b_FR006](https://lucascranach.org/imageserver-2021/CH_SORW_1925-1b_FR006/imageData-1.1.json).
 
