@@ -1,3 +1,5 @@
+<!-- toc -->
+
 ## Format
 
 All images need to be saved as uncompressed tif-Files. Documents, drawings, diagrams etc. can also be provided as pdf files. We prefer for original images the highest available resolution! 
