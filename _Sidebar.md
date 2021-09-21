@@ -6,6 +6,7 @@
 ## Import
 - [Crystal Report aus TMS](https://github.com/lucascranach/cda-orga/wiki/XMLDOCS:-Doku-des-Crystal-Reports-aus-dem-TMS)
 - [Importskripte](Scripts)
+- [Import HowTo](Import-der-Datenbank)
 
 ## Konzepte
 - [Technisches Konzept Cranach Grafiken](Tech-Konzept-Cranach-Grafiken)
