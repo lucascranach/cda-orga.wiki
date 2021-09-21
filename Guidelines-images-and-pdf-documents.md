@@ -7,7 +7,7 @@ All images need to be saved as uncompressed tif-Files. Documents, drawings, diag
 - x-ray plates: 100%, 600dpi, B & W 16 bit, tiff.
 - Black and white photographs: 100%, 300dpi, Colour RGB 16 bit, tiff (black background)
 
-> Pleae save all tif-files as RGB or AdobeRGB; 8-Bit(24-bit colour) or 16-bit(48-bit colour)
+> Please save all tif-files as RGB or AdobeRGB; 8-Bit(24-bit colour) or 16-bit(48-bit colour)
 
 
 ## File name
