@@ -1,4 +1,4 @@
-Für alle Artefakte stehen verschiedene Bildgrößen bereit. Die Bildgrößen **xsmall**, **small** und **medium** liegen als JPG komprimierte Dateien vor und enthalten kein Wasserzeichen. Die Bildgröße **origin** liegt ebenfalls als JPG komprimierte Datei vor und enthält ein Wasserzeichen. Sie ist in der Originalgröße der ursprünglichen TIF Datei abgelegt. Darüber hinaus liegt jeweils noch ein Version im [Deep Zoomable Image Format](https://en.wikipedia.org/wiki/Deep_Zoom) vor. 
+Für alle Artefakte stehen verschiedene Bildgrößen bereit. Die Bildgrößen **xsmall**, **small** und **medium** liegen als JPG komprimierte Dateien vor und enthalten kein Wasserzeichen. Die Bildgröße **origin** liegt ebenfalls als JPG komprimierte Datei vor und enthält ein Wasserzeichen. Sie ist in der Originalgröße der ursprünglichen TIF Datei abgelegt. Darüber hinaus liegt jeweils noch eine Version im [Deep Zoomable Image Format](https://en.wikipedia.org/wiki/Deep_Zoom) vor. 
 
 Die einzelnen Ressourcen und weitere **Metadaten** zu den Artefakten werden in einer **JSON Datei** pro Artefakt bereit gestellt. Diese Datei ist zusammen mit den Bilddateien im Dateisystem organisiert. Die Verzeichnisstruktur wird weiter unten erläutert.
 
@@ -85,7 +85,7 @@ Hieraus ergibt sich folgender Verzeichnisname für obiges Beispiel: [CH_SORW_192
 
 ## Grafiken
 
-Bei den Grafiken wird zwischen **Abzügen** und **Repräsentanten** unterschieden. Repräsentanten stehen für eine Druckplatte, mit der mehrere Abzüge, teils auch in verschiedenen *Auflagen* und *Zuständen*. Ein Repräsentant enthält somit ein oder mehrere Abzüge.
+Bei den Grafiken wird zwischen **Abzügen** und **Repräsentanten** unterschieden. Repräsentanten stehen für eine Druckplatte, mit der mehrere Abzüge, teils auch in verschiedenen *Auflagen* und *Zuständen* erstellt wurden. Ein Repräsentant enthält somit ein oder mehrere Abzüge.
 
 ### Repräsentanten
 Der Verzeichnisname für das Artefakt-Verzeichnis bei Grafik Repräsentanten sich aus der *Inventarnummer* dem Präfix *GWN_* zusammen.
@@ -110,4 +110,4 @@ Hieraus ergibt sich folgender Verzeichnisname für obiges Beispiel: [G_AT_A_DG19
 ----
 
 ## Archivalien
-
+tbd
