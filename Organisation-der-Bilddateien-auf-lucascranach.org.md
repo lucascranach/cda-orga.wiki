@@ -107,7 +107,5 @@ Hieraus ergibt sich folgender Verzeichnisname für obiges Beispiel: [G_AT_A_DG19
 
 ----
 
-----
-
 ## Archivalien
 tbd
