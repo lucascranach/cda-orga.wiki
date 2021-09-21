@@ -1,7 +1,7 @@
 ## Dokus & HowTos
 - [Organisation der Bilddateien auf lucascranach.org](Organisation-der-Bilddateien-auf-lucascranach.org)
 - [Guidelines images and pdf documents](Guidelines-images-and-pdf-documents)
-- [Metadaten IPTC](Metadaten-IPTC)
+- [Metadaten IPTC](Metadaten----IPTC)
 
 ## Import
 - [Crystal Report aus TMS](https://github.com/lucascranach/cda-orga/wiki/XMLDOCS:-Doku-des-Crystal-Reports-aus-dem-TMS)
