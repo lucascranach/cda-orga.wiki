@@ -6,6 +6,8 @@ Graphiken | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibun
 Graphik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 1510 | Druckgraphik, Kupferstich | Lucas Cranach d. Ältere
 Gemälde | Titel, Datierung | Klassifizierung | Besitzer [alternative Klassifizierung Malerei auf Papier /Painting on Paper Malerei auf textilem Bildträger]
 Gemälde Beispiel | Kreuzigung Christi, sog. "Schottenkreuzigung", 1501 | Malerei auf Holz | Kunsthistorisches Museum, Wien
+Archivalien | Objekttitel Typ (Zusammenfassung) [nach gewisser Zeichenzahl abschneiden…], Datierung | Klassifizierung | Besitzer 
+Archivalien Beispiel | In der unteren Hofstube werden Farben vom Markt für "den Maler" gemischt…, 1505 – 1506 | Archivalie | Thüringisches Hauptstaatsarchiv Weimar
 
 
 
