@@ -16,6 +16,6 @@ Type | Title | Subtitle | Text | Additional Text
 ---|---|---|---|---
 Graphiken | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung | Maße
 Graphik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 1510 | Druckgraphik, Kupferstich | Lucas Cranach d. Ältere | Darstellungsmaß: 132 x 118 mm (+- 5 mm) [cda 2019]
-Gemälde | Titel, Datierung | Klassifizierung | Zuschreibung (nur ersten Wert angeben, ohne Quelle] | Maße [übernehme nur den ersten Wert (‚Maße Bildträger‘, oder ‚Maße sichtbare Bildfläche‘) aus Tabelle?, ohne Quelle] | Besitzer
+Gemälde | Titel, Datierung | Klassifizierung | Zuschreibung (nur ersten Wert angeben, ohne Quelle] | Maße [übernehme nur den ersten Wert (‚Maße Bildträger‘, oder ‚Maße sichtbare Bildfläche‘) aus Tabelle?, ohne Quelle] | Besitzer
 
 
