@@ -4,6 +4,8 @@ Type | Title | Subtitle | Text
 ---|---|---|---
 Graphiken | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung
 Graphik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 1510 | Druckgraphik, Kupferstich | Lucas Cranach d. Ältere
+Gemälde | Titel, Datierung | Klassifizierung | Besitzer [alternative Klassifizierung Malerei auf Papier /Painting on Paper Malerei auf textilem Bildträger]
+
 
 
 ## List View
