@@ -13,6 +13,7 @@
 - [Sortierreihenfolge der Graphiken](Sortierreihenfolge)
 - [RESTful-API](RESTful-API)
 - [Relaunch](Relaunch)
+- [Zuordnung Daten in Suchergebnissen](Zuordnung-Daten-in-Suchergebnissen)
 
 ## Misc
 - [Mengengerüst 2025](Mengengerüst-2025)
