@@ -1,9 +1,10 @@
 ## Step 1: Rohdaten bereitstellen
-Datensätze in vollständigen Objektverzeichnissen in folgendes Verzeichnis legen:
+Datensätze in **vollständigen Objektverzeichnissen** in folgendes Verzeichnis legen:
 
 ```
 /home/mkpacc/CURRENT_IMPORT/_source
 ```
+> Vollständig heißt: alle Rohdaten des Objekts, die nachher online sichtbar sein sollen müssen enthalten sein. 
 
 ## Step 2: Suffixe in Lowercase umwandeln
 Leider sind die Dateiendungen (*.tif) manchmal auch in Versalien. Das ist nicht optimal. Daher einmal folgendes Script ausführen:
@@ -20,3 +21,19 @@ php /home/cnoss/cranach-document-tools/process-documents.php
 ```
 
 Es folgt ein kleiner Dialog, der selbsterklärend ist. Danach müssen mit dem selben Skript die Dokumente katalogisiert werden. Also noch mal das Script anschmeißen und dem Dialog folgen.
+
+## Step 5: Derivate der Bilder erzeugen
+Für die Nutzung im Web rechnen wir verschiedene Bildgrößen und -formate. Dazu muss folgendes Script gestartet werden:
+
+```
+php /home/cnoss/cranach-image-tools/process-images.php
+```
+
+Hier dem Dialog folgen und «Derivate erzeugen» auswählen. Danach das gleiche Skript noch mal starten und diesmal «DZI Tiles erzeugen» auswählen.
+
+## Step 6: Bilder katalogisieren
+
+Dazu auch wieder das *process-images* Skript nutzen und die Option «JSON Dateien erzeugen» wählen.
+
+## Konfiguration
+Bei den Skripten sind die Pfade im Kopfbereich der Datei oder in einer gesonderten Konfigurationsdatei angegeben. Diese bei Bedarf anpassen.
