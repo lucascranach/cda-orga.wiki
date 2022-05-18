@@ -22,13 +22,16 @@ php /home/cnoss/cranach-document-tools/process-documents.php
 
 Es folgt ein kleiner Dialog, der selbsterklärend ist. Danach müssen mit dem selben Skript die Dokumente katalogisiert werden. Also noch mal das Script anschmeißen und dem Dialog folgen.
 
-## Step 5: Derivate der Bilder erzeugen
+## Step 5: Derivate & Tiles von den Bildern erzeugen
+
+### Derivate erzeugen
 Für die Nutzung im Web rechnen wir verschiedene Bildgrößen und -formate. Dazu muss folgendes Script gestartet werden:
 
 ```
 php /home/cnoss/cranach-image-tools/process-images.php
 ```
 
+### Tiles erzeugen
 Hier dem Dialog folgen und «Derivate erzeugen» auswählen. Danach das gleiche Skript noch mal starten und diesmal «DZI Tiles erzeugen» auswählen.
 
 ## Step 6: Bilder katalogisieren
@@ -37,3 +40,15 @@ Dazu auch wieder das *process-images* Skript nutzen und die Option «JSON Dateie
 
 ## Konfiguration
 Bei den Skripten sind die Pfade im Kopfbereich der Datei oder in einer gesonderten Konfigurationsdatei angegeben. Diese bei Bedarf anpassen.
+
+## Step 7: Metadaten extrahieren
+
+## Step 8: Dokumente extrahieren und katalogisieren
+
+## Step 9: Bild- und Dokumentdaten mit TMS Export zusammen führen
+
+## Step 10: Artefakte neu generieren
+
+## Step 11: Datenschnittstelle aktualisieren
+
+## Step 12: Aufräumen
