@@ -75,7 +75,17 @@ Die erstellten Derivate, Dokumente und Metadaten müssen auf dem Server in folge
 /var/www/html/data-proxy/iptc-metadata
 ```
 
+#### Import Skript
+Für die Zusammenführung der Daten wird der [Importer](https://github.com/lucascranach/importer) benötigt. Die XML-Exporte aus TMS müssen im Importer Verzeichnis an folgendem Platz liegen:
 
+```
+input
+  20220728
+    CDA-A_Datenuebersicht_20220728.xml
+    CDA-GR_Datenuebersicht_20220728.xml
+    CDA-GR_RestDokumente_20220728.xml
+    …
+``
 
 ## Step 9: Artefakte neu generieren
 
