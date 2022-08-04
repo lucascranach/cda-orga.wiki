@@ -25,14 +25,25 @@ Es folgt ein kleiner Dialog, der selbsterklärend ist. Danach müssen mit dem se
 ## Step 5: Derivate & Tiles von den Bildern erzeugen
 
 ### Derivate erzeugen
-Für die Nutzung im Web rechnen wir verschiedene Bildgrößen und -formate. Dazu muss folgendes Script gestartet werden:
+Für die Nutzung im Web rechnen wir verschiedene Bildgrößen und -formate. Dazu muss das *process-images.php* Script gestartet werden:
 
 ```
 php /home/cnoss/cranach-image-tools/process-images.php
 ```
 
-### Tiles erzeugen
-Hier dem Dialog folgen und «Derivate erzeugen» auswählen. Danach das gleiche Skript noch mal starten und diesmal «DZI Tiles erzeugen» auswählen.
+#### Derivate erzeugen
+Hier dem Dialog folgen und «Derivate erzeugen» auswählen. Bitte dabei Quell- und Zielverzeichnis prüfen. Quelldatei sollten hier liegen 
+```
+/home/mkpacc/CURRENT_IMPORT/_source
+```
+
+Das Zielverzeichnis sollte folgendes sein
+```
+/home/mkpacc/CURRENT_IMPORT/_target
+```
+
+#### Tiles erzeugen
+Danach das gleiche Skript noch mal starten und diesmal «DZI Tiles erzeugen» auswählen.
 
 ## Step 6: Bilder katalogisieren
 
