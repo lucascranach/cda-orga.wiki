@@ -20,7 +20,7 @@ Die PDF Dateien für Analysen und Reports werden im Verzeichnis */var/www/docume
 php /home/cnoss/cranach-document-tools/process-documents.php
 ```
 
-Es folgt ein kleiner Dialog, der selbsterklärend ist. Danach müssen mit dem selben Skript die Dokumente katalogisiert werden. Also noch mal das Script anschmeißen und dem Dialog folgen.
+Das Skript ist Teil der [Cranach Document Tools](https://github.com/lucascranach/cranach-document-tools). Nach dem Start folgt ein kleiner Dialog, der selbsterklärend ist. Danach müssen mit dem selben Skript die Dokumente katalogisiert werden. Also noch mal das Script anschmeißen und dem Dialog folgen.
 
 ## Step 5: Derivate & Tiles von den Bildern erzeugen
 
