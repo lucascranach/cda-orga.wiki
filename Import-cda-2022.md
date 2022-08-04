@@ -25,7 +25,7 @@ Es folgt ein kleiner Dialog, der selbsterklärend ist. Danach müssen mit dem se
 ## Step 5: Derivate & Tiles von den Bildern erzeugen
 
 ### Derivate erzeugen
-Für die Nutzung im Web rechnen wir verschiedene Bildgrößen und -formate. Dazu muss das *process-images.php* Script gestartet werden:
+Für die Nutzung im Web rechnen wir verschiedene Bildgrößen und -formate. Dazu muss das *process-images.php* Script von den [Cranach Image Tools](https://github.com/lucascranach/cranach-image-tools) gestartet werden:
 
 ```
 php /home/cnoss/cranach-image-tools/process-images.php
@@ -50,7 +50,7 @@ Danach das gleiche Skript noch mal starten und diesmal «DZI Tiles erzeugen» au
 Dazu auch wieder das *process-images* Skript nutzen und die Option «JSON Dateien erzeugen» wählen.
 
 ## Konfiguration
-Bei den Skripten sind die Pfade im Kopfbereich der Datei oder in einer gesonderten Konfigurationsdatei angegeben. Diese bei Bedarf anpassen.
+Bei den Skripten sind die Pfade im Kopfbereich der Datei oder in einer gesonderten Konfigurationsdatei `image-tools-config.json` angegeben. Diese bei Bedarf anpassen.
 
 ## Step 7: Metadaten extrahieren
 
