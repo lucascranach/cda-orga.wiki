@@ -85,7 +85,16 @@ input
     CDA-GR_Datenuebersicht_20220728.xml
     CDA-GR_RestDokumente_20220728.xml
     …
-``
+```
+
+In der *index.html* muss die Date Variable auf das Datum des Exports angepasst werden:
+```
+$date = '20220728';
+```
+
+> Leider ist die Benamung der Dateien im Export nicht immer ganz sauber. Hier muss häufig händisch korrigiert werden. Der Importer wirft einen Fehler, wenn ein Dateiname nicht passt.
+
+Der Import hat eine `.cache` Verzeichnis für die Bildreferenzen. Falls sie Bestandsbilder geändert haben, muss dieser gelöscht werden.
 
 ## Step 9: Artefakte neu generieren
 
