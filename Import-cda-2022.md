@@ -53,13 +53,32 @@ Dazu auch wieder das *process-images* Skript nutzen und die Option «JSON Dateie
 Bei den Skripten sind die Pfade im Kopfbereich der Datei oder in einer gesonderten Konfigurationsdatei `image-tools-config.json` angegeben. Diese bei Bedarf anpassen.
 
 ## Step 7: Metadaten extrahieren
+Dazu auch wieder das *process-images* Skript nutzen und die Option «Metadaten extrahieren» wählen.
 
-## Step 8: Dokumente extrahieren und katalogisieren
+## Step 8: Bild- und Dokumentdaten mit TMS Export zusammen führen
 
-## Step 9: Bild- und Dokumentdaten mit TMS Export zusammen führen
+### Vorbereitung
+Die erstellten Derivate, Dokumente und Metadaten müssen auf dem Server in folgenden Verzeichnissen liegen:
 
-## Step 10: Artefakte neu generieren
+#### Derivate
+```
+/home/mkpacc/imageserver-data-hiRes2022
+```
 
-## Step 11: Datenschnittstelle aktualisieren
+#### Dokumente (PDF)
+```
+/var/www/documents
+```
 
-## Step 12: Aufräumen
+#### IPTC Metadaten
+```
+/var/www/html/data-proxy/iptc-metadata
+```
+
+
+
+## Step 9: Artefakte neu generieren
+
+## Step 10: Datenschnittstelle aktualisieren
+
+## Step 11: Aufräumen
