@@ -19,3 +19,6 @@ Schön einfach. Hatte aber nur ein iPad zur Hand.
 
 ## Icons auf dem Bild
 Halte ich in dem Kontext für keine gute Lösung. Macht das Bild kaputt. Überdeckt ggf. Die wichtigste Stelle im Bild.
+
+## Collections die dieses Bild enthalten
+Helfen, gerade Novizen wie mir, beim Explorieren des Werks
