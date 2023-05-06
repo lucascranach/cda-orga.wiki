@@ -7,6 +7,7 @@
 
 ### Inspirationen
 - [TheRembrandtDatabase](http://rembrandtdatabase.org/)
+- [Review Neuer-Rijksmuseum-Katalog](https://github.com/lucascranach/cda-orga/wiki/Neuer-Rijksmuseum-Katalog)
 
 ### Admintools
 - [Image Browser](https://lucascranach.org/admin/image-browser/index.html)
