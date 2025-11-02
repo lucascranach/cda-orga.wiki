@@ -26,5 +26,7 @@ Grafiken
 Die Ziffer, die den jeweiligen Werknormdatensatz pro Jahr bezeichnet ist also einfach eine Stelle innerhalb des Vierblocks nach vorne gerückt, von 0001 zu 0010, die letzte Ziffer im Vierblock ist somit den Einschüben vorbehalten. Es stellt sich an manchen Stellen als sinnvoll heraus, gewisse Sprünge in der Reihenfolge zu machen, etwa von 1506-0010-01 zur folgenden Nummer 1506-0010-15. An diesen Stellen ist zu erwarten, dass sich später noch hinzukommende Blätter dazwischenschieben werden. 
 
 ## Vorschlag Zeichnungen
+```
 1530-00010          = 5 + 10*1000                    = 1530-10005
+```
 
