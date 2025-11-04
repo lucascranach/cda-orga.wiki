@@ -31,9 +31,9 @@ Die Ziffer, die den jeweiligen Werknormdatensatz pro Jahr bezeichnet ist also ei
 ```
 
 ## Vorschlag Archivalien
----
-1530-000010         = 6 + 10*1000                    = 1530-100006
----
+```
+1530-000010         = 6 + 10*1000                    = 1530-10006
+```
 
 Die Reihenfolge, in der die Werke eines Jahres angezeigt werden sollen, lautet:
 1. Gemälde
