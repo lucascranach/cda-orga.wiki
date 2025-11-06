@@ -11,7 +11,7 @@
 
 ## Konzepte
 - [Technisches Konzept Cranach Grafiken](Tech-Konzept-Cranach-Grafiken)
-- [Sortierreihenfolge der Graphiken und Zeichnungen](Sortierreihenfolge)
+- [Sortierreihenfolge der Graphiken und Zeichnungen](Sortierreihenfolge-der-Grafiken-und-Zeichnungen)
 - [RESTful-API](RESTful-API)
 - [Relaunch](Relaunch)
 - [Zuordnung Daten in Suchergebnissen](Zuordnung-Daten-in-Suchergebnissen)
