@@ -32,7 +32,7 @@ Archivalie Beispiel | In der unteren Hofstube werden Farben vom Markt für "den
 
 ## List View
 
-> Achtung: hier müssen in einer Tabelle alle Typen angezeigt werden können, d.h. die Inhalte der Spalten müssen für die verschiedenen Typen semantisch gleich oder sehr ähnlich sein.
+### Achtung: hier müssen in einer Tabelle alle Typen angezeigt werden können, d.h. die Inhalte der Spalten müssen für die verschiedenen Typen semantisch gleich oder sehr ähnlich sein.
 
 <img width="1441" height="112" alt="image" src="https://github.com/user-attachments/assets/88f0f276-80eb-4eb3-b740-c5260d0c4dff" />
 
