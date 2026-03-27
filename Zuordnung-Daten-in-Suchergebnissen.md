@@ -15,6 +15,20 @@ Druckgrafik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 15
 Archivalien | Objekttitel Typ (Zusammenfassung) [nach gewisser Zeichenzahl abschneiden…], Datierung
 Archivalie Beispiel | In der unteren Hofstube werden Farben vom Markt für "den Maler" gemischt…, 1505 – 1506
 
+## Extended Card View
+
+<img width="487" height="207" alt="image" src="https://github.com/user-attachments/assets/1bcdbe26-d8ab-465d-84e1-71bba005fb4b" />
+
+Type | Title | Subtitle | Text | Additional Text
+---|---|---|---|---
+Malerei | Titel, Datierung | Klassifizierung | Zuschreibung (nur ersten Wert angeben, ohne Quelle] | Maße [übernehme nur den ersten Wert (‚Maße Bildträger‘, oder ‚Maße sichtbare Bildfläche‘) aus Tabelle?, ohne Quelle] | Besitzer
+Zeichnungen | | |
+Zeichnungen Beispiel | | |
+Malerei Beispiel | Kreuzigung Christi, sog. "Schottenkreuzigung", 1501 | Malerei auf Holz | Lucas Cranach der Ältere | Maße Bildträger: 58,4 x 45,8 x 2,6 cm | Kunsthistorisches Museum, Wien
+Druckgrafik | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung | Maße
+Druckgrafik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 1510 | Druckgraphik, Kupferstich | Lucas Cranach d. Ältere | Darstellungsmaß: 132 x 118 mm (+- 5 mm) [cda 2019]
+Archivalien | Objekttitel Typ (Zusammenfassung) [nach gewisser Zeichenzahl abschneiden…], Datierung
+Archivalie Beispiel | In der unteren Hofstube werden Farben vom Markt für "den Maler" gemischt…, 1505 – 1506
 
 ## List View
 
