@@ -5,11 +5,12 @@
 
 Type | Title | Subtitle | Text
 ---|---|---|---
-Graphiken | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung
-Graphiken (in Übersicht der Auflagen) | Besitzer/Repository | CDA-ID 
-Graphik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 1510 | Druckgraphik, Kupferstich | Lucas Cranach d. Ältere
-Gemälde | Titel, Datierung | Klassifizierung | Besitzer [alternative Klassifizierung Malerei auf Papier /Painting on Paper Malerei auf textilem Bildträger]
-Gemälde Beispiel | Kreuzigung Christi, sog. "Schottenkreuzigung", 1501 | Malerei auf Holz | Kunsthistorisches Museum, Wien
+Malerei | Titel, Datierung | Klassifizierung | Besitzer [alternative Klassifizierung Malerei auf Papier /Painting on Paper Malerei auf textilem Bildträger]
+Malerei Beispiel | Kreuzigung Christi, sog. "Schottenkreuzigung", 1501 | Malerei auf Holz | Kunsthistorisches Museum, Wien
+Zeichnungen | | |
+Druckgrafik | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung
+Druckgrafik (in Übersicht der Auflagen) | Besitzer/Repository | CDA-ID 
+Druckgrafik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 1510 | Druckgraphik, Kupferstich | Lucas Cranach d. Ältere
 Archivalien | Objekttitel Typ (Zusammenfassung) [nach gewisser Zeichenzahl abschneiden…], Datierung
 Archivalie Beispiel | In der unteren Hofstube werden Farben vom Markt für "den Maler" gemischt…, 1505 – 1506
 
