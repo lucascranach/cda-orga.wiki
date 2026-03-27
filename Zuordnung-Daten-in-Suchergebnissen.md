@@ -1,5 +1,8 @@
 ## Card View
 
+<img width="248" height="361" alt="image" src="https://github.com/user-attachments/assets/f9ebd232-226c-464f-837e-bec3aa49e1cf" />
+
+
 Type | Title | Subtitle | Text
 ---|---|---|---
 Graphiken | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung
