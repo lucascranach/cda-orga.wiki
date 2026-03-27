@@ -32,7 +32,9 @@ Archivalie Beispiel | In der unteren Hofstube werden Farben vom Markt für "den
 
 ## List View
 
-Type | Title | Subtitle | Text | Additional Text
+<img width="1441" height="112" alt="image" src="https://github.com/user-attachments/assets/88f0f276-80eb-4eb3-b740-c5260d0c4dff" />
+
+Type | Titel | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4
 ---|---|---|---|---
 Graphiken | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung | Maße
 Gemälde | Titel, Datierung | Klassifizierung | Zuschreibung (nur ersten Wert angeben, ohne Quelle] | Maße [übernehme nur den ersten Wert (‚Maße Bildträger‘, oder ‚Maße sichtbare Bildfläche‘) aus Tabelle?, ohne Quelle] | Besitzer
