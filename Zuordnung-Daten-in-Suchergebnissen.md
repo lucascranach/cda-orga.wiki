@@ -7,8 +7,8 @@ Type | Title | Subtitle | Text
 ---|---|---|---
 Malerei | Titel, Datierung | Klassifizierung | Besitzer [alternative Klassifizierung Malerei auf Papier /Painting on Paper Malerei auf textilem Bildträger]
 Malerei Beispiel | Kreuzigung Christi, sog. "Schottenkreuzigung", 1501 | Malerei auf Holz | Kunsthistorisches Museum, Wien
-Zeichnungen | | |
-Zeichnungen Beispiel | | |
+Zeichnungen | Titel, Datierung | Klassifizierung | Besitzer
+Zeichnungen Beispiel | Kreuzigung Christi  | Zeichnung auf Vergé-Papier | Kunsthistorisches Museum, Wien
 Druckgrafik | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung
 Druckgrafik (in Übersicht der Auflagen) | Besitzer/Repository | CDA-ID 
 Druckgrafik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 1510 | Druckgraphik, Kupferstich | Lucas Cranach d. Ältere
@@ -22,8 +22,8 @@ Archivalie Beispiel | In der unteren Hofstube werden Farben vom Markt für "den
 Type | Title | Subtitle | Text | Additional Text
 ---|---|---|---|---
 Malerei | Titel, Datierung | Klassifizierung | Zuschreibung (nur ersten Wert angeben, ohne Quelle] | Maße [übernehme nur den ersten Wert (‚Maße Bildträger‘, oder ‚Maße sichtbare Bildfläche‘) aus Tabelle?, ohne Quelle] | Besitzer
-Zeichnungen | | |
-Zeichnungen Beispiel | | |
+Zeichnungen | Titel, Datierung | Klassifizierung | Besitzer
+Zeichnungen Beispiel | Kreuzigung Christi  | Zeichnung auf Vergé-Papier | Kunsthistorisches Museum, Wien
 Malerei Beispiel | Kreuzigung Christi, sog. "Schottenkreuzigung", 1501 | Malerei auf Holz | Lucas Cranach der Ältere | Maße Bildträger: 58,4 x 45,8 x 2,6 cm | Kunsthistorisches Museum, Wien
 Druckgrafik | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung | Maße
 Druckgrafik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 1510 | Druckgraphik, Kupferstich | Lucas Cranach d. Ältere | Darstellungsmaß: 132 x 118 mm (+- 5 mm) [cda 2019]
@@ -38,10 +38,10 @@ Archivalie Beispiel | In der unteren Hofstube werden Farben vom Markt für "den
 
 Type | Titel | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4
 ---|---|---|---|---|---
-Malerei | Titel, Datierung | Klassifizierung | Zuschreibung (nur ersten Wert angeben, ohne Quelle] | Maße [übernehme nur den ersten Wert (‚Maße Bildträger‘, oder ‚Maße sichtbare Bildfläche‘) aus Tabelle?, ohne Quelle] | Besitzer |
+Malerei | Titel, Datierung | Zuschreibung (nur ersten Wert angeben, ohne Quelle, Überschrift bitte "Zuschreibung" statt "Künstler" bzw. "Attribution"] | Klassifizierung | Besitzer | Datierung (bitte von "Datum" zu "Datierung" ändern
 Malerei Beispiel | Kreuzigung Christi, sog. "Schottenkreuzigung", 1501 | Malerei auf Holz | Lucas Cranach der Ältere | Maße Bildträger: 58,4 x 45,8 x 2,6 cm | Kunsthistorisches Museum, Wien |
-Zeichnungen | | | | |
-Zeichnungen Beispiel | | | | |
+Zeichnungen | Titel, Datierung | Klassifizierung | Besitzer | Datierung (bitte von "Datum" zu "Datierung" ändern
+Zeichnungen Beispiel | Kreuzigung Christi  | Zeichnung auf Vergé-Papier | Kunsthistorisches Museum, Wien | um 1502
 Druckgrafik | Titel, Datierung | Klassifizierung, Objektbezeichnung | Zuschreibung | Maße | 
 Druckgrafik Beispiel | Doppelbildnis Friedrichs des Weisen, Kurfürst von…, 1510 | Druckgraphik, Kupferstich | Lucas Cranach d. Ältere | Darstellungsmaß: 132 x 118 mm (+- 5 mm) [cda 2019] |
 Archivalien | Objekttitel Typ (Zusammenfassung) [nach gewisser Zeichenzahl abschneiden…], Datierung |
